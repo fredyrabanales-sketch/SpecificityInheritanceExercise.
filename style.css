@@ -1,0 +1,66 @@
+html { font-size: 16px; }
+body { font-family: system-ui, Arial, sans-serif; color: #222; line-height: 1.6; }
+
+.wrap {
+    color: #333;
+    font-size: 18px;
+}
+
+h1 {
+    color: red;
+}
+
+.headline {
+    color: green;
+}
+
+#main { 
+    color: blue;
+}
+
+h1.title {
+    color: purple;
+}
+
+:root h1#main.title.headline {
+    color: orange;
+}
+
+.wrap h1 {
+    color: brown;
+}
+
+.text.note {
+    color: teal;
+}
+
+.note.text {
+    color: crimson;
+}
+
+.panel .text.note {
+    color:  #0a4a7a;
+}
+
+#card .cta {
+    color: #0055cc;
+}
+
+.site-footer {
+    color: #666;
+    font-size: 14px;
+}
+
+.text {
+    color: #4a4a4a;
+}
+
+#card p.text:first-of-type {
+  background-color: lightgray;
+}
+
+a[target="_blank"] {
+  color: #ff0000;
+}
+
+
